@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "date": "2024-11-10",
+    "title": "Vue 3.4 Released with New Performance Improvements",
+    "content": "Vue 3.4 brings significant performance enhancements including improved reactivity system and faster template compilation. The update focuses on reducing memory usage and increasing rendering speed.",
+    "category": "Technology"
+  },
+  {
+    "id": 2,
+    "date": "2024-11-08",
+    "title": "Introducing Atenda: Multi-Tenant Attendance Platform",
+    "content": "We're excited to announce Atenda, a comprehensive platform for managing attendance and building community engagement across multiple organizations. Features include role-based access control and real-time updates.",
+    "category": "Product Launch"
+  },
+  {
+    "id": 3,
+    "date": "2024-11-05",
+    "title": "Best Practices for Educational Technology Integration",
+    "content": "Learn how educational institutions are successfully integrating technology into their teaching methods. This article covers practical strategies for improving student engagement and tracking progress.",
+    "category": "Education"
+  },
+  {
+    "id": 4,
+    "date": "2024-11-03",
+    "title": "Bootstrap 5.3 Adds New Color Modes",
+    "content": "Bootstrap 5.3 introduces a new color mode feature that allows developers to easily implement dark mode and custom themes. This update improves accessibility and user experience.",
+    "category": "Technology"
+  },
+  {
+    "id": 5,
+    "date": "2024-11-01",
+    "title": "Community Engagement in Religious Organizations",
+    "content": "Explore how modern tools are helping churches and religious organizations strengthen their communities. Digital platforms enable better communication and member participation.",
+    "category": "Community"
+  },
+  {
+    "id": 6,
+    "date": "2024-10-28",
+    "title": "TypeScript 5.3 Brings Import Attributes",
+    "content": "TypeScript 5.3 introduces import attributes, providing better support for JSON modules and other non-JavaScript files. This feature enhances type safety across your entire codebase.",
+    "category": "Technology"
+  },
+  {
+    "id": 7,
+    "date": "2024-10-25",
+    "title": "Effective Attendance Tracking Strategies",
+    "content": "Discover proven strategies for tracking student attendance effectively. Learn how digital tools can reduce administrative burden while improving accuracy and insights.",
+    "category": "Education"
+  },
+  {
+    "id": 8,
+    "date": "2024-10-22",
+    "title": "Role-Based Access Control in Web Applications",
+    "content": "Understanding RBAC is crucial for building secure multi-tenant applications. This guide covers implementation best practices and common pitfalls to avoid.",
+    "category": "Security"
+  },
+  {
+    "id": 9,
+    "date": "2024-10-20",
+    "title": "Supabase Announces Real-Time Updates Enhancement",
+    "content": "Supabase has improved its real-time capabilities, offering lower latency and better scalability for applications that need instant data synchronization across clients.",
+    "category": "Technology"
+  },
+  {
+    "id": 10,
+    "date": "2024-10-18",
+    "title": "Building Accessible Web Forms",
+    "content": "Accessibility should be a priority in web development. Learn how to create forms that are usable by everyone, including proper labeling, ARIA attributes, and keyboard navigation.",
+    "category": "Accessibility"
+  },
+  {
+    "id": 11,
+    "date": "2024-10-15",
+    "title": "Language Learning Centers Embrace Digital Tools",
+    "content": "Language learning centers are adopting digital platforms to track student progress and facilitate communication. These tools help teachers provide more personalized instruction.",
+    "category": "Education"
+  },
+  {
+    "id": 12,
+    "date": "2024-10-12",
+    "title": "Vite 5.0 Delivers Faster Build Times",
+    "content": "Vite 5.0 focuses on performance optimization, delivering significantly faster build times and improved HMR. The update also includes better TypeScript support and plugin ecosystem.",
+    "category": "Technology"
+  },
+  {
+    "id": 13,
+    "date": "2024-10-10",
+    "title": "Social Features That Drive Community Engagement",
+    "content": "Likes, comments, and polls are more than just features—they're tools for building vibrant communities. Learn how to implement social features that encourage meaningful interaction.",
+    "category": "Community"
+  },
+  {
+    "id": 14,
+    "date": "2024-10-08",
+    "title": "Mobile-First Design Principles",
+    "content": "Mobile-first design ensures your application works seamlessly across all devices. This approach prioritizes mobile users while gracefully scaling up to larger screens.",
+    "category": "Design"
+  },
+  {
+    "id": 15,
+    "date": "2024-10-05",
+    "title": "Data Privacy in Multi-Tenant Systems",
+    "content": "Multi-tenant systems require careful attention to data privacy and isolation. Row-level security and proper database design are essential for protecting user data.",
+    "category": "Security"
+  },
+  {
+    "id": 16,
+    "date": "2024-10-03",
+    "title": "PostgreSQL 16 Improves Query Performance",
+    "content": "PostgreSQL 16 brings significant performance improvements for complex queries and better support for parallel processing. Upgrade recommendations and migration guides are now available.",
+    "category": "Technology"
+  },
+  {
+    "id": 17,
+    "date": "2024-10-01",
+    "title": "Effective Teacher Training for Digital Platforms",
+    "content": "Successful digital platform adoption requires comprehensive teacher training. This article outlines strategies for helping educators feel confident using new technology tools.",
+    "category": "Education"
+  },
+  {
+    "id": 18,
+    "date": "2024-09-28",
+    "title": "Pagination Best Practices for Large Datasets",
+    "content": "Handling large datasets efficiently requires smart pagination strategies. Learn about cursor-based pagination, infinite scroll, and when to use each approach.",
+    "category": "Development"
+  },
+  {
+    "id": 19,
+    "date": "2024-09-25",
+    "title": "Creating Polls and Surveys in Community Platforms",
+    "content": "Polls and surveys are powerful tools for gathering community feedback and encouraging participation. Discover design patterns that maximize engagement and provide valuable insights.",
+    "category": "Community"
+  },
+  {
+    "id": 20,
+    "date": "2024-09-22",
+    "title": "Vue Router 4.3 Adds Enhanced Navigation Guards",
+    "content": "Vue Router 4.3 introduces more powerful navigation guards with better TypeScript support and improved error handling. These features make building complex routing logic easier and more maintainable.",
+    "category": "Technology"
+  }
+]
